@@ -48,7 +48,7 @@ declare class ClientDocument<TDocument extends foundry.abstract.Document = found
      * Application in this object will have its render method called by {@link Document#render}.
      * @see {@link Document#render}
      */
-    override apps: Record<string, Application>;
+    apps: Record<number, Application>;
 
     /** A cached reference to the FormApplication instance used to configure this Document. */
     protected _sheet: FormApplication | null;
