@@ -1,0 +1,102 @@
+{
+  "name": "Aura: Courageous Anthem",
+  "type": "effect",
+  "img": "systems/pf2e/icons/spells/inspire-courage.webp",
+  "effects": [],
+  "folder": "YTpgfVBBSf6gGvub",
+  "flags": {
+    "core": {},
+    "exportSource": {
+      "world": "_pf2beginners",
+      "system": "pf2e",
+      "coreVersion": "9.269",
+      "systemVersion": "3.13.1"
+    }
+  },
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>A 'good enough' aura for @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Courageous Anthem} (technically not an aura, but, meh...)</p>\n<p>Made it as a 1 round effect, with sustained. Reapply every round, use Symon's Lingering Heroics macro or shift-click effect to edit in the proper duration (if you have the Extempore Effects module, which you should...).</p>"
+    },
+    "rules": [
+      {
+        "effects": [
+          {
+            "uuid": "Compendium.pf2e.spell-effects.Item.beReeFroAx24hj83",
+            "affects": "allies"
+          },
+          {
+            "uuid": "Compendium.pf2e.feat-effects.Item.oXG7eX26FmePmwUF",
+            "affects": "allies",
+            "predicate": [
+              "feat:discordant-voice"
+            ]
+          }
+        ],
+        "key": "Aura",
+        "traits": [
+          "auditory"
+        ],
+        "radius": 60,
+        "slug": "aura-effect-inspire-courage",
+        "level": "@actor.level"
+      }
+    ],
+    "slug": null,
+    "_migration": {
+      "version": 0.894,
+      "lastMigration": null,
+      "previous": {
+        "schema": 0.878,
+        "foundry": "11.315",
+        "system": "5.9.3"
+      }
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [],
+      "rarity": "common"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start",
+      "sustained": true
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null,
+    "target": null,
+    "unidentified": false
+  },
+  "ownership": {
+    "default": 0,
+    "pkVBUO4Y1VpgZhqS": 3
+  },
+  "_stats": {
+    "systemId": "pf2e",
+    "systemVersion": "5.9.3",
+    "coreVersion": "11.315",
+    "createdTime": 1665671947293,
+    "modifiedTime": 1700330985316,
+    "lastModifiedBy": "pkVBUO4Y1VpgZhqS"
+  },
+  "_id": "KIPV1TiPCzlhuAzo",
+  "sort": 0,
+  "_key": "!items!KIPV1TiPCzlhuAzo"
+}
